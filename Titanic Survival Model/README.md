@@ -1,6 +1,19 @@
-#Titanic Survival Model
+# Titanic Survival Model
 
-This is a simple hands on practice of Model like Logistic Regression, KNN, Naive Bayes, Decision Tree and SVM.
-Where i used all these model and check which model give more accuracy.
+This project provides hands-on practice with machine learning classification algorithms to predict survival on the Titanic.
 
-By: Utsav Kumar Jha
+## Models Used
+
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Naive Bayes
+- Decision Tree
+- Support Vector Machine (SVM)
+
+## Objective
+
+The goal is to implement and compare these models based on their prediction accuracy and identify the best-performing model.
+
+## Author
+
+Utsav Kumar Jha
